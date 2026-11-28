@@ -14,7 +14,7 @@ export const contactContent: ContactContent = {
       type: "mail",
     },
     {
-      href: "https://github.com/andyOlarte514",
+      href: "https://github.com/af-olarte-c",
       ariaLabel: "Andy's GitHub profile",
       type: "github",
     },

@@ -37,7 +37,7 @@ describe("contactContent", () => {
   it("second link is the github link", () => {
     const githubLink = contactContent.links[1];
     expect(githubLink?.type).toBe("github");
-    expect(githubLink?.href).toBe("https://github.com/andyOlarte514");
+    expect(githubLink?.href).toBe("https://github.com/af-olarte-c");
     expect(githubLink?.ariaLabel).toBe("Andy's GitHub profile");
   });
 

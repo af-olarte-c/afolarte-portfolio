@@ -98,7 +98,7 @@ describe("CVDocument", () => {
 
   it("Test 14: GitHub URL appears without https:// prefix", () => {
     render(<CVDocument />);
-    expect(screen.getByText(/github\.com\/andyOlarte514/)).toBeInTheDocument();
+    expect(screen.getByText(/github\.com\/af-olarte-c/)).toBeInTheDocument();
     expect(screen.queryByText(/https:\/\/github\.com/)).not.toBeInTheDocument();
   });
 

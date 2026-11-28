@@ -103,4 +103,4 @@ Auto-deploys on Vercel: pushes to `main` go to production, PRs get preview URLs.
 
 ---
 
-Andy Francisco Olarte Cardona — Medellín, Colombia · [andy.olarte514@gmail.com](mailto:andy.olarte514@gmail.com) · [GitHub](https://github.com/andyOlarte514)
+Andy Francisco Olarte Cardona — Medellín, Colombia · [andy.olarte514@gmail.com](mailto:andy.olarte514@gmail.com) · [GitHub](https://github.com/af-olarte-c)

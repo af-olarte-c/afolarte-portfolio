@@ -281,7 +281,7 @@ test.describe("Contact section content", () => {
       .locator("#contact")
       .getByRole("link", { name: "Andy's GitHub profile" });
     await expect(githubLink).toHaveAttribute("target", "_blank");
-    await expect(githubLink).toHaveAttribute("href", "https://github.com/andyOlarte514");
+    await expect(githubLink).toHaveAttribute("href", "https://github.com/af-olarte-c");
   });
 });
 
