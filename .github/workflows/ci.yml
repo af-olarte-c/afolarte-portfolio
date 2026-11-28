@@ -9,7 +9,7 @@ on:
 jobs:
   ci:
     name: Lint, Test, Build, E2E, Lighthouse
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # Playwright 1.60 does not support ubuntu-26.04 (ubuntu-latest)
 
     steps:
       - uses: actions/checkout@v5
