@@ -5,14 +5,13 @@ Actualizado: 2026-11-28 (medido con git; el estado de v1.0 sale de `.planning/ST
 ## En curso
 
 - Nada en curso.
-- `main` va 1 commit adelante de `origin/main`: `feat: add Multiempleos engagement to CodeBranch
-experience entry` (`src/lib/experienceContent.ts`). Falta el "sí" de Andy para pushear (deploya a prod).
 
 ## Hecho
 
 - v1.0 Portfolio Launch: 6/6 fases y 31/31 planes según `.planning/STATE.md` (2026-06-06).
-- 2026-11-28: GSD retirado; flujo orquestador + agentes (`CLAUDE.md` § Workflow).
+- 2026-11-28: GSD retirado; flujo con el plugin andy-kit (`CLAUDE.md` § Workflow).
+- 2026-11-28: subido `feat: add Multiempleos engagement to CodeBranch experience entry`.
 
 ## Esperando a Andy
 
-- Push del commit pendiente.
+- Nada.
