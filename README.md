@@ -2,7 +2,7 @@
 
 Personal portfolio site for **Andy Francisco Olarte Cardona**, Senior Frontend / Full-Stack Engineer (10+ years). Built to let a hiring manager or recruiter understand his level, see concrete technical impact, and reach out — in one visit.
 
-**Live:** [andyolarte.dev](https://andyolarte.dev)
+**Live:** [afolarte-portfolio.vercel.app](https://afolarte-portfolio.vercel.app)
 
 ## What's on the site
 

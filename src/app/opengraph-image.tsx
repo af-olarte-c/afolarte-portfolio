@@ -7,7 +7,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default function Image(): ImageResponse {
-  const siteUrl = process.env["NEXT_PUBLIC_SITE_URL"] ?? "andyolarte.dev";
+  const siteUrl = process.env["NEXT_PUBLIC_SITE_URL"] ?? "afolarte-portfolio.vercel.app";
 
   return new ImageResponse(
     <div

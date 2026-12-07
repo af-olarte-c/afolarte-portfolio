@@ -19,7 +19,9 @@ export const metadata: Metadata = {
   title: "Andy Olarte — Senior Frontend Engineer",
   description:
     "Portfolio of Andy Olarte, Senior Frontend / Full-Stack Engineer with 10+ years of experience building scalable web applications.",
-  metadataBase: new URL(process.env["NEXT_PUBLIC_SITE_URL"] ?? "https://andyolarte.dev"),
+  metadataBase: new URL(
+    process.env["NEXT_PUBLIC_SITE_URL"] ?? "https://afolarte-portfolio.vercel.app"
+  ),
   openGraph: {
     type: "website",
     title: "Andy Olarte — Senior Frontend Engineer",
